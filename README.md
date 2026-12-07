@@ -178,22 +178,6 @@ Currently, I'm focused on building **portfolio-grade AI/ML projects** and deepen
   </tr>
 </table>
 
-## 🧑‍💻 About Me
-
-🎓 **B.Tech in Computer Science & Engineering**, Graphic Era Hill University, Dehradun<br>
-🤖 Currently focused on **AI/ML & Generative AI**: RAG, LLM applications, AI agents and agentic workflows<br>
-📚 Learning deeper **Machine Learning, Neural Networks, Deep Learning & TensorFlow**<br>
-🛠️ Building practical projects rather than only following tutorials<br>
-📈 Interested in **algorithmic trading and quantitative systems**<br>
-🌐 Strong interest in backend, APIs and full-stack application development<br>
-🎯 Goal: build production-quality AI systems and grow into an **AI/ML Engineer**
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PriyamKeshri&hide_border=true&border_radius=14&background=0B1020&stroke=FFFFFF22&ring=818CF8&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A5B4FC&sideLabels=A5B4FC&dates=94A3B8" alt="GitHub contribution streak">
-</p>
-
 ## 💭 Current Goal
 
 > **Build intelligent systems that are not just impressive demos, but useful, maintainable and production-ready applications.**
